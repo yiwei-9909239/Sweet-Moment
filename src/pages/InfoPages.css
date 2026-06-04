@@ -1,0 +1,86 @@
+/* =========================================
+   About, FAQ, Policy
+   ========================================= */
+.info-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FDFBF7; 
+  padding: 40px 0 80px 0;
+}
+
+.info-page .page-container {
+  max-width: 800px; 
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.info-page .page-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #4A3728;
+  text-align: center;
+}
+
+.info-content {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(74, 55, 40, 0.05);
+}
+
+.info-section {
+  margin-bottom: 40px;
+}
+
+.info-section:last-child {
+  margin-bottom: 0;
+}
+
+.info-section h2 {
+  font-size: 22px;
+  color: #C08552;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #F4EBD9;
+}
+
+.info-section p {
+  font-size: 16px;
+  color: #795C46;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+
+.custom-collapse {
+  background-color: #FDFBF7 !important;
+  border: 1px solid #F4EBD9 !important;
+  border-radius: 8px !important;
+}
+
+.custom-collapse .ant-collapse-item {
+  border-bottom: 1px solid #F4EBD9 !important;
+}
+
+.custom-collapse .ant-collapse-header-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #4A3728 !important;
+}
+
+.custom-collapse .ant-collapse-content {
+  background-color: white !important;
+  border-top: 1px solid #F4EBD9 !important;
+}
+
+.custom-collapse .ant-collapse-content p {
+  margin: 0;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .info-content { padding: 24px; }
+  .info-page .page-title { font-size: 24px; margin-bottom: 24px; }
+  .info-section h2 { font-size: 18px; }
+}

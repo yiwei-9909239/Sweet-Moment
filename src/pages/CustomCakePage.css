@@ -1,0 +1,202 @@
+/* =========================================
+   1. 頁面整體與排版 
+   ========================================= */
+.custom-cake-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FDFBF7;
+  padding: 24px 0;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #4A3728;
+  text-align: center;
+}
+
+.custom-content {
+  background-color: #FDFBF7;
+  padding: 32px;
+  border-radius: 8px;
+}
+
+/* 選項卡片 */
+.options-card,
+.preview-card {
+  height: 100%;
+}
+
+.options-card h2,
+.preview-card h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: #C08552;
+}
+
+/* =========================================
+   2. 左側：客製化選項表單區塊
+   ========================================= */
+.progress-section {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #E8D8C8;
+}
+
+.progress-section p {
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #4A3728;
+}
+
+.option-group {
+  margin-bottom: 24px;
+}
+
+.option-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #4A3728;
+}
+
+.char-count {
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+  text-align: right;
+}
+
+/* =========================================
+   3. 右側：預覽區塊
+   ========================================= */
+.cake-preview-container {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 8px;
+  overflow: visible;
+  margin-bottom: 24px;
+}
+
+/* 所有蛋糕元件 */
+.cake-part {
+  position: absolute;
+  object-fit: contain;
+  pointer-events: none;
+  transition: all 0.3s ease-in-out; 
+  transform: translateX(-50%);  
+}
+
+/* 蛋糕本體 */
+.base-layer {
+  width: 72%;      
+  height: auto;     
+  bottom: 9.5%;      
+  left: 50%;
+  z-index: 1;       
+}
+
+/* 淋面層 */
+.glaze-layer {
+  width: 76%;       
+  height: auto;
+  bottom: 12%;      
+  left: 50%;
+  z-index: 2;
+}
+
+/* =========================================
+   4. 右側：結帳與總價區塊
+   ========================================= */
+.summary {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #FDFBF7;
+  border-radius: 8px;
+}
+
+.summary h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #C08552;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #E8D8C8;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-item span {
+  color: #795C46;
+}
+
+.summary-item strong {
+  color: #4A3728;
+}
+
+.purchase-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.price-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #F4EBD9;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.total-price {
+  font-size: 24px;
+  color: #C84B31;
+  font-weight: bold;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  height: 48px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* =========================================
+   5. 響應式設計 
+   ========================================= */
+@media (max-width: 768px) {
+  .custom-content {
+    padding: 16px;
+  }
+
+  .page-container {
+    padding: 0 12px;
+  }
+
+  .page-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  /* 手機版將預覽框稍微改小 */
+  .cake-preview-container {
+    height: 350px;
+  }
+}

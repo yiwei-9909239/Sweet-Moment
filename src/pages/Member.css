@@ -1,0 +1,276 @@
+.member-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FDFBF7;
+  padding: 24px 0;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #4A3728;
+}
+
+.member-info-card {
+  height: 100%;
+  border-radius: 12px;
+}
+
+.member-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.member-header h2 {
+  font-size: 20px;
+  margin-top: 16px;
+  color: #4A3728;
+}
+
+.member-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detail-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.detail-item .icon {
+  font-size: 18px;
+  color: #C08552;
+  margin-top: 4px;
+}
+
+.detail-item p {
+  margin: 0;
+}
+
+.detail-item .label {
+  font-size: 12px;
+  color: #795C46;
+  margin-bottom: 4px;
+}
+
+.detail-item .value {
+  font-size: 14px;
+  color: #4A3728;
+  font-weight: 500;
+}
+
+/* =========================================
+   統計區域與儀表板 (Dashboard) 寬卡片
+   ========================================= */
+.statistics {
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  height: 100%;
+  border-radius: 12px;
+  border: 1px solid #E8D8C8;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(74, 55, 40, 0.03);
+}
+
+.dashboard-card .ant-card-body {
+  padding: 32px; /* 增加內邊距讓儀表板更大氣 */
+}
+
+/* 讓左右兩塊內容橫向排列 */
+.dashboard-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+/* 左側：總訂單數 */
+.dashboard-left {
+  flex: 0 0 25%; /* 固定佔 25% 寬度 */
+  border-right: 1px dashed #E8D8C8; /* 優雅的分隔虛線 */
+  padding-right: 32px;
+  margin-right: 32px;
+  text-align: center;
+}
+
+/* 右側：會員等級與進度條 */
+.dashboard-right {
+  flex: 1; /* 佔滿剩下的寬度 */
+}
+
+/* 標題與數值字體設定 */
+.stat-label {
+  font-size: 14px;
+  color: #795C46; 
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 28px;
+  color: #4A3728; 
+  font-weight: bold;
+}
+
+.dashboard-left .stat-value {
+  font-size: 36px; /* 總訂單數字再放大一點點 */
+}
+
+.tier-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.tier-title {
+  font-size: 28px;
+  color: #C08552; 
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.tier-amount-wrap {
+  text-align: right;
+}
+
+/* 進度條區塊背景與文字 */
+.tier-progress-section {
+  background-color: #FDFBF7;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.progress-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #795C46;
+  margin-bottom: 8px;
+}
+
+.progress-fraction {
+  font-weight: 600;
+  color: #4A3728;
+}
+
+.maxed-out {
+  color: #C08552;
+  font-weight: 600;
+  justify-content: center;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* =========================================
+   訂單紀錄區塊
+   ========================================= */
+.order-history-card {
+  border-radius: 12px;
+}
+
+.order-history-card h3 {
+  font-size: 18px;
+  color: #C08552;
+  margin-bottom: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 0;
+}
+
+.empty-state p {
+  color: #795C46;
+  font-size: 14px;
+}
+
+.empty-state .hint {
+  color: #D4A373;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.order-table {
+  width: 100%;
+}
+
+.order-id {
+  color: #C08552;
+  font-weight: 600;
+}
+
+.order-id:hover {
+  color: #D4A373;
+}
+
+.status-badge {
+  display: inline-block;
+  background-color: #F4EBD9;
+  color: #C08552;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   響應式設計
+   ========================================= */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 0 12px;
+  }
+
+  .page-title {
+    font-size: 20px;
+  }
+
+  .member-header h2 {
+    font-size: 16px;
+  }
+
+  /* 手機版：儀表板卡片改為上下排列 */
+  .dashboard-card .ant-card-body {
+    padding: 24px 16px; /* 手機版內邊距縮小 */
+  }
+
+  .dashboard-wrapper {
+    flex-direction: column; /* 改為上下排列 */
+  }
+  
+  .dashboard-left {
+    width: 100%;
+    border-right: none; /* 移除右側分隔線 */
+    border-bottom: 1px dashed #E8D8C8; /* 分隔線改到下方 */
+    padding-right: 0;
+    margin-right: 0;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .tier-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .tier-amount-wrap {
+    text-align: left;
+  }
+
+  .order-history-card h3 {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,112 @@
+/* ==============================================
+   Footer 頁尾
+   ============================================== */
+.footer-component {
+  background-color: #3E2723; 
+  margin-top: 0px;
+  padding: 64px 24px 32px 24px !important;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content {
+  margin-bottom: 48px;
+}
+
+.brand-story h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #C08552; 
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.brand-story p {
+  color: #E8D8C8; 
+  line-height: 1.8;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.footer-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #C08552; 
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #E8D8C8; 
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #D4A373; 
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #5A4036; 
+  padding-top: 24px;
+}
+
+.footer-bottom p {
+  color: #A68A75; 
+  font-size: 13px;
+  margin: 0;
+}
+
+.footer-bottom-links {
+  margin-top: 12px;
+}
+
+.footer-bottom-links a {
+  color: #A68A75;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.3s ease;
+  margin: 0 12px;
+}
+
+.footer-bottom-links a:hover {
+  color: #D4A373;
+}
+
+.footer-bottom-links .divider {
+  color: #5A4036;
+  margin: 0 4px;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  .footer-component {
+    padding: 48px 16px 24px 16px !important;
+  }
+  .footer-content {
+    margin-bottom: 32px;
+  }
+  .brand-story h3,
+  .footer-section h4 {
+    font-size: 16px;
+  }
+  .brand-story p,
+  .footer-links a {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,139 @@
+.contact-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FDFBF7;
+  padding: 24px 0;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #4A3728;
+}
+
+.contact-info-section h2,
+.contact-form-card h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #C08552;
+  margin-bottom: 24px;
+}
+
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.contact-info-card {
+  border-left: 4px solid #C08552; 
+  border-radius: 8px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  font-size: 24px;
+  color: #C08552;
+  margin-top: 4px;
+}
+
+.contact-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #4A3728;
+}
+
+.contact-content .main {
+  font-size: 14px;
+  color: #C08552;
+  font-weight: 500;
+  margin: 0 0 4px 0;
+}
+
+.contact-content .sub {
+  font-size: 12px;
+  color: #795C46;
+  margin: 0;
+}
+
+.business-hours {
+  background-color: #F4EBD9; 
+  border: 1px solid #E8D8C8;
+  border-radius: 8px;
+}
+
+.business-hours h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #C08552;
+  margin-bottom: 16px;
+}
+
+.hours-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.hour-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #E8D8C8;
+}
+
+.hour-item:last-child {
+  border-bottom: none;
+}
+
+.hour-item .day {
+  font-weight: 600;
+  color: #4A3728;
+}
+
+.hour-item .time {
+  color: #C08552;
+  font-weight: 600;
+}
+
+.contact-form-card { height: 100%; border-radius: 8px; }
+.contact-form { margin-top: 16px; }
+
+.contact-form .ant-form-item-label > label {
+  font-weight: 600;
+  color: #4A3728;
+}
+
+.contact-form .ant-input,
+.contact-form .ant-input-textarea > textarea {
+  border-radius: 8px;
+}
+
+.contact-form .ant-input:focus,
+.contact-form .ant-input-textarea > textarea:focus {
+  border-color: #C08552;
+  box-shadow: 0 0 0 2px rgba(192, 133, 82, 0.2);
+}
+
+@media (max-width: 768px) {
+  .page-container { padding: 0 12px; }
+  .page-title { font-size: 20px; }
+  .contact-info-section h2, .contact-form-card h2 { font-size: 16px; }
+  .contact-item { gap: 12px; }
+  .contact-icon { font-size: 20px; }
+  .contact-content h3 { font-size: 14px; }
+}

@@ -1,0 +1,81 @@
+.shop-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FDFBF7;
+  padding: 24px 0;
+}
+
+.page-container {
+  max-width: 1200px; margin: 0 auto; padding: 0 24px;
+}
+
+.page-title {
+  font-size: 28px; font-weight: bold; margin-bottom: 24px; color: #4A3728;
+}
+
+.filter-section {
+  display: flex; gap: 24px; margin-bottom: 32px;
+  background-color: #FDFBF7; padding: 16px 24px;
+  border-radius: 12px; flex-wrap: wrap;
+  box-shadow: 0 4px 15px rgba(74, 55, 40, 0.05);
+}
+
+.filter-group { display: flex; align-items: center; gap: 12px; }
+.filter-group label { font-weight: 600; color: #4A3728; }
+
+.dessert-card {
+  height: 100%; transition: all 0.3s ease; border-radius: 12px; overflow: hidden;
+}
+
+.dessert-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(74, 55, 40, 0.12);
+}
+
+.card-image-wrapper {
+  position: relative; width: 100%; height: 200px;
+  overflow: hidden; background-color: #F4EBD9;
+}
+.card-image-wrapper img {
+  width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;
+}
+.dessert-card:hover .card-image-wrapper img { transform: scale(1.05); }
+
+.sold-out-badge {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  background-color: rgba(74, 55, 40, 0.8); /* 深巧克力半透明 */
+  color: white; padding: 8px 16px; border-radius: 4px; font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.dessert-card h3 {
+  font-size: 18px; font-weight: 600; margin-bottom: 8px; color: #4A3728;
+}
+
+.category-tag {
+  display: inline-block; background-color: #F4EBD9; color: #C08552;
+  padding: 4px 12px; border-radius: 12px; font-size: 12px; margin-bottom: 8px;
+}
+
+.description {
+  font-size: 13px; color: #795C46; margin-bottom: 12px;
+  line-height: 1.5; min-height: 39px;
+}
+
+.card-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 12px; border-top: 1px dashed #E8D8C8; /* 虛線更可愛 */
+}
+
+.price { font-size: 18px; font-weight: bold; color: #C84B31; }
+
+.loading-container {
+  display: flex; justify-content: center; align-items: center; min-height: 400px;
+}
+
+@media (max-width: 768px) {
+  .filter-section { flex-direction: column; gap: 12px; }
+  .filter-group { width: 100%; }
+  .page-container { padding: 12px; }
+  .page-title { font-size: 20px; }
+}
